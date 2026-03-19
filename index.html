@@ -1,175 +1,178 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-
-<meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Happy Birthday Azure 💙</title>
-
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&family=Great+Vibes&display=swap" rel="stylesheet">
+<title>Happy Birthday Azure 🎂</title>
 
 <style>
-
-body{
-margin:0;
-font-family:'Poppins',sans-serif;
-background:linear-gradient(135deg,#0f172a,#1e293b);
-color:white;
-overflow:hidden;
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to bottom right, #f8e8ff, #e6f0ff);
+  text-align: center;
+  color: #333;
 }
 
-/* slider */
-
-.slider{
-display:flex;
-width:300%;
-height:100vh;
-transition:0.5s;
+.container {
+  padding: 40px 20px;
 }
 
-.slide{
-width:100%;
-flex-shrink:0;
-display:flex;
-justify-content:center;
-align-items:center;
-text-align:center;
-padding:20px;
+h1 {
+  color: #6a1b9a;
 }
 
-/* content */
-
-.box{
-max-width:400px;
+button {
+  padding: 12px 25px;
+  border: none;
+  border-radius: 20px;
+  font-size: 15px;
+  cursor: pointer;
+  margin: 10px;
 }
 
-h1{
-font-family:'Great Vibes',cursive;
-font-size:50px;
-color:#60a5fa;
+.open {
+  background: #6a1b9a;
+  color: white;
 }
 
-p{
-margin-top:10px;
-opacity:.85;
-line-height:1.6;
+.gift {
+  background: #9575cd;
+  color: white;
 }
 
-/* button */
-
-.btn{
-margin-top:25px;
-padding:12px 28px;
-border:none;
-border-radius:25px;
-background:#60a5fa;
-color:white;
-cursor:pointer;
-font-size:16px;
+.hidden {
+  display: none;
 }
 
-.btn:hover{
-background:#3b82f6;
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  margin: 20px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
 }
 
-/* small glow */
-
-.box{
-background:rgba(255,255,255,0.05);
-padding:30px;
-border-radius:15px;
-backdrop-filter:blur(10px);
-box-shadow:0 0 25px #60a5fa33;
+.badge {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background: white;
+  padding: 8px 14px;
+  border-radius: 12px;
+  font-weight: bold;
+  color: #6a1b9a;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
 }
 
+/* subtle floating dots */
+.dot {
+  position: fixed;
+  width: 6px;
+  height: 6px;
+  background: #c5a3ff;
+  border-radius: 50%;
+  animation: float 6s linear infinite;
+}
+
+@keyframes float {
+  0% { transform: translateY(100vh); opacity: 1; }
+  100% { transform: translateY(-10vh); opacity: 0; }
+}
 </style>
-
 </head>
 
 <body>
 
-<div class="slider" id="slider">
+<div class="badge">🎂 Birthday</div>
 
-<!-- slide 1 -->
+<!-- Main -->
+<div class="container" id="main">
+  <h1>Happy Birthday, Azure 🎉</h1>
+  <p>@selflove_paglu</p>
+  <p>Wishing you a wonderful day filled with happiness and good moments.</p>
 
-<div class="slide">
-
-<div class="box">
-
-<h1>Azure 💙</h1>
-<p>@selflove_paglu</p>
-
-<p>
-ᥲ ᥣιᴛᴛᥣᥱ sρᥱᥴιᥲᥣ ᑯᥲy  
-f᧐r ᥲ sρᥱᥴιᥲᥣ ρᥱrs᧐ᥒ ✨
-</p>
-
-<button class="btn" onclick="next()">Next ➜</button>
-
+  <button class="open" onclick="openGifts()">Open</button>
 </div>
 
+<!-- Gifts -->
+<div class="container hidden" id="gifts">
+  <h1>A Few Things For You 🎁</h1>
+
+  <button class="gift" onclick="showWish()">💌 Message</button>
+  <button class="gift" onclick="showQuote()">✨ Thought</button>
+  <button class="gift" onclick="showNote()">🌸 Note</button>
 </div>
 
-<!-- slide 2 -->
-
-<div class="slide">
-
-<div class="box">
-
-<p>
-ᥕιsɦ ᥡ᧐ᥙ ᥲ ᑯᥲy fιᥣᥣᥱᑯ  
-ᥕιᴛɦ sⲙιᥣᥱs, ᥴᥲᥣⲙ ᥎ιᑲᥱs  
-ᥲᥒᑯ ᥲ ᥣ᧐ᴛ ᧐f ɦᥲρριᥒᥱss ✨  
-
-ᥲᥒᑯ ᥴᥲkᥱ ᴛ᧐ ᑲᥲᥒᴛᥲ ɦι 😄🎂
-</p>
-
-<button class="btn" onclick="next()">Next ➜</button>
-
+<!-- Message -->
+<div class="container hidden" id="wish">
+  <div class="card">
+    <h2>Birthday Wishes 💌</h2>
+    <p>
+      Wishing you a very Happy Birthday, Azure.<br><br>
+      May this year bring you growth, peace, and success in everything you pursue.<br><br>
+      Stay strong, stay positive, and keep moving forward with confidence.
+    </p>
+  </div>
 </div>
 
+<!-- Quote -->
+<div class="container hidden" id="quote">
+  <div class="card">
+    <h2>Thought for Today ✨</h2>
+    <p>
+      "Progress may be slow, but it is still progress. Keep going."
+    </p>
+  </div>
 </div>
 
-<!-- slide 3 -->
-
-<div class="slide">
-
-<div class="box">
-
-<h1>Happy Birthday 🎂</h1>
-
-<p>
-ᥲᥣᥕᥲᥡs ᥲ ɦᥲρρy ᥲᥒᑯ  
-ᥴ᥆᧐ᥣ ρᥱrs᧐ᥒ ᥣιkᥱ ᥡ᧐ᥙ 💙  
-
-𝙷𝚊𝚟𝚎 𝚊 𝚐𝚛𝚎𝚊𝚝 𝚢𝚎𝚊𝚛 ✨
-</p>
-
-<button class="btn" onclick="restart()">Start Again ↺</button>
-
-</div>
-
-</div>
-
+<!-- Note -->
+<div class="container hidden" id="note">
+  <div class="card">
+    <h2>A Small Note 🌸</h2>
+    <p>
+      You are doing better than you think.<br><br>
+      Keep believing in yourself. Good things take time.
+    </p>
+  </div>
 </div>
 
 <script>
-
-let index=0
-
-function next(){
-index++
-document.getElementById("slider").style.transform=
-"translateX(-"+index*100+"%)"
+function openGifts(){
+  document.getElementById("main").classList.add("hidden");
+  document.getElementById("gifts").classList.remove("hidden");
 }
 
-function restart(){
-index=0
-document.getElementById("slider").style.transform="translateX(0)"
+function showWish(){
+  hideAll();
+  document.getElementById("wish").classList.remove("hidden");
 }
 
+function showQuote(){
+  hideAll();
+  document.getElementById("quote").classList.remove("hidden");
+}
+
+function showNote(){
+  hideAll();
+  document.getElementById("note").classList.remove("hidden");
+}
+
+function hideAll(){
+  document.getElementById("gifts").classList.add("hidden");
+  document.getElementById("wish").classList.add("hidden");
+  document.getElementById("quote").classList.add("hidden");
+  document.getElementById("note").classList.add("hidden");
+}
+
+/* subtle animation */
+setInterval(() => {
+  const dot = document.createElement("div");
+  dot.classList.add("dot");
+  dot.style.left = Math.random() * 100 + "vw";
+  document.body.appendChild(dot);
+  setTimeout(() => dot.remove(), 6000);
+}, 300);
 </script>
 
 </body>
-  </html>
+</html>
