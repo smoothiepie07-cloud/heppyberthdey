@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Birthday Azure 💙</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&family=Great+Vibes&display=swap" rel="stylesheet">
+
+<style>
+
+body{
+margin:0;
+font-family:'Poppins',sans-serif;
+background:linear-gradient(135deg,#0f172a,#1e293b);
+color:white;
+overflow:hidden;
+}
+
+/* slider */
+
+.slider{
+display:flex;
+width:300%;
+height:100vh;
+transition:0.5s;
+}
+
+.slide{
+width:100%;
+flex-shrink:0;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+}
+
+/* content */
+
+.box{
+max-width:400px;
+}
+
+h1{
+font-family:'Great Vibes',cursive;
+font-size:50px;
+color:#60a5fa;
+}
+
+p{
+margin-top:10px;
+opacity:.85;
+line-height:1.6;
+}
+
+/* button */
+
+.btn{
+margin-top:25px;
+padding:12px 28px;
+border:none;
+border-radius:25px;
+background:#60a5fa;
+color:white;
+cursor:pointer;
+font-size:16px;
+}
+
+.btn:hover{
+background:#3b82f6;
+}
+
+/* small glow */
+
+.box{
+background:rgba(255,255,255,0.05);
+padding:30px;
+border-radius:15px;
+backdrop-filter:blur(10px);
+box-shadow:0 0 25px #60a5fa33;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="slider" id="slider">
+
+<!-- slide 1 -->
+
+<div class="slide">
+
+<div class="box">
+
+<h1>Azure 💙</h1>
+<p>@selflove_paglu</p>
+
+<p>
+ᥲ ᥣιᴛᴛᥣᥱ sρᥱᥴιᥲᥣ ᑯᥲy  
+f᧐r ᥲ sρᥱᥴιᥲᥣ ρᥱrs᧐ᥒ ✨
+</p>
+
+<button class="btn" onclick="next()">Next ➜</button>
+
+</div>
+
+</div>
+
+<!-- slide 2 -->
+
+<div class="slide">
+
+<div class="box">
+
+<p>
+ᥕιsɦ ᥡ᧐ᥙ ᥲ ᑯᥲy fιᥣᥣᥱᑯ  
+ᥕιᴛɦ sⲙιᥣᥱs, ᥴᥲᥣⲙ ᥎ιᑲᥱs  
+ᥲᥒᑯ ᥲ ᥣ᧐ᴛ ᧐f ɦᥲρριᥒᥱss ✨  
+
+ᥲᥒᑯ ᥴᥲkᥱ ᴛ᧐ ᑲᥲᥒᴛᥲ ɦι 😄🎂
+</p>
+
+<button class="btn" onclick="next()">Next ➜</button>
+
+</div>
+
+</div>
+
+<!-- slide 3 -->
+
+<div class="slide">
+
+<div class="box">
+
+<h1>Happy Birthday 🎂</h1>
+
+<p>
+ᥲᥣᥕᥲᥡs ᥲ ɦᥲρρy ᥲᥒᑯ  
+ᥴ᥆᧐ᥣ ρᥱrs᧐ᥒ ᥣιkᥱ ᥡ᧐ᥙ 💙  
+
+𝙷𝚊𝚟𝚎 𝚊 𝚐𝚛𝚎𝚊𝚝 𝚢𝚎𝚊𝚛 ✨
+</p>
+
+<button class="btn" onclick="restart()">Start Again ↺</button>
+
+</div>
+
+</div>
+
+</div>
+
+<script>
+
+let index=0
+
+function next(){
+index++
+document.getElementById("slider").style.transform=
+"translateX(-"+index*100+"%)"
+}
+
+function restart(){
+index=0
+document.getElementById("slider").style.transform="translateX(0)"
+}
+
+</script>
+
+</body>
+  </html>
